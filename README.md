@@ -49,5 +49,4 @@ it misses many students who fail, and it knows nothing about health, family or e
 Its fairness across groups of students has not been tested.
 
 ## Demo
-
-No demo link yet.
+https://pass-fail-predictor-ayvenwm55fp92gnjhxuj5i.streamlit.app/
